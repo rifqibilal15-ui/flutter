@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class DetailScreen extends StatelessWidget {
   const DetailScreen({super.key});
@@ -110,9 +110,8 @@ class DetailScreen extends StatelessWidget {
                     const SizedBox(height: 26),
                     Text(
                       'Tentang tempat ini',
-                      style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                        fontWeight: FontWeight.bold,
-                      ),
+                      style: Theme.of(context).textTheme.titleLarge
+                          ?.copyWith(fontWeight: FontWeight.bold),
                     ),
                     const SizedBox(height: 8),
                     const Text(
@@ -120,17 +119,13 @@ class DetailScreen extends StatelessWidget {
                       'bernuansa pedesaan Eropa di kawasan Lembang. Nikmati '
                       'arsitektur khas, taman yang asri, spot foto menarik, '
                       'serta suasana sejuk khas dataran tinggi Bandung.',
-                      style: TextStyle(
-                        height: 1.6,
-                        color: Color(0xFF555D58),
-                      ),
+                      style: TextStyle(height: 1.6, color: Color(0xFF555D58)),
                     ),
                     const SizedBox(height: 26),
                     Text(
                       'Galeri wisata Bandung',
-                      style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                        fontWeight: FontWeight.bold,
-                      ),
+                      style: Theme.of(context).textTheme.titleLarge
+                          ?.copyWith(fontWeight: FontWeight.bold),
                     ),
                     const SizedBox(height: 12),
                     SizedBox(
@@ -207,10 +202,6 @@ class _InformationDivider extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Container(
-      width: 1,
-      height: 54,
-      color: const Color(0xFFE7EAE7),
-    );
+    return Container(width: 1, height: 54, color: const Color(0xFFE7EAE7));
   }
 }
